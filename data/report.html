@@ -1,0 +1,44 @@
+
+        <!DOCTYPE html>
+        <html>
+        <meta charset="utf-8">
+        <title>芯片测试数据分析报告</title>
+        <style>
+            body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 40px; background-color: #f4f7f6; color: #333; }
+            h1 { color: #2c3e50; border-bottom: 2px solid #3498db; padding-bottom: 10px; }
+            h2 { color: #2980b9; margin-top: 30px; }
+            .card { background: white; padding: 25px; border-radius: 10px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); margin-bottom: 30px; }
+            .summary { font-size: 1.2em; }
+            .summary span { font-weight: bold; color: #e74c3c; }
+            table { border-collapse: collapse; width: 50%; margin-top: 10px; }
+            th, td { border: 1px solid #ddd; padding: 10px; text-align: center; }
+            th { background-color: #3498db; color: white; }
+            img { max-width: 100%; height: auto; border: 1px solid #eee; border-radius: 5px; margin-top: 10px; }
+        </style>
+    </head>
+    <body>
+        <h1>芯片测试数据分析报告 (ATE Report)</h1>
+        
+        <div class="card summary">
+            <h2>一、总体概况</h2>
+            <p>总测试 Die 数：<span>300</span> 颗</p>
+            <p>总体良率：<span>90.00%</span></p>
+        </div>
+
+        <div class="card">
+            <h2>二、各 Wafer 良率统计</h2>
+            <img src="./yield_chart.png" alt="良率柱状图">
+            <table>
+                <tr><th>Wafer ID</th><th>Yield (良率)</th></tr>
+                <tr><td>W01</td><td>86.00%</td></tr><tr><td>W02</td><td>94.00%</td></tr><tr><td>W03</td><td>90.00%</td></tr>
+            </table>
+        </div>
+
+        <div class="card">
+            <h2>三、Wafer Map 分布 (以 W01 为例)</h2>
+            <p>绿色方块为 Pass (Bin=1)，红色方块为 Fail (Bin!=1)</p>
+            <img src="./wafer_map_W01.png" alt="Wafer Map">
+        </div>
+        </body>
+        </html>
+    
